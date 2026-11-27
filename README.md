@@ -34,6 +34,14 @@ This repository is the source of truth for Wikcia Studio releases. The installer
 - **Same-release self-healing.** Launch-time recovery checks explicitly checkpointed application files against a verified checkpoint.
 - **Recipient-owned accounts.** No credentials, subscriptions, or inference-consent grants are included. You authenticate your own model providers.
 
+## Official product information and evaluation resources
+
+Wikcia Studio is developed by Love & Pixels. For product information, licensing enquiries and demonstrations, see the [official Wikcia Studio presentation](https://byloveandpixels.com/en/portfolio/wikcia-studio).
+
+If you are evaluating model providers for your installation, the studio publishes a [repeatable LLM evaluation guide](https://byloveandpixels.com/en/insights/how-to-benchmark-llms-reliably) and a [free benchmark comparison tool](https://byloveandpixels.com/en/tools/llm-benchmark-lab). The tool compares your own observed results and costs; it does not run inference or endorse a specific model.
+
+For business and integration enquiries, visit [Love & Pixels](https://byloveandpixels.com/en) or email sales@byloveandpixels.com.
+
 ## Security
 
 This is a **private** repository. Do not change visibility without explicit authorization. Credentials and secrets must never be committed.
