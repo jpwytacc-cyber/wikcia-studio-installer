@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "product": "wikcia-studio-installer",
+  "billingOwner": "wikcia-one",
+  "stripeMode": "none_in_client",
+  "visibility": "hidden",
+  "enforcement": false,
+  "status": "shared_studio_license",
+  "planCodes": [
+    "studio.starter",
+    "studio.business",
+    "studio.agency",
+    "studio.founding_business"
+  ],
+  "legacyContracts": "unchanged",
+  "userFiles": "always accessible",
+  "releaseGate": "verified signed license activation, approved scope, existing contract migration, webhook reconciliation and explicit release approval"
+}
